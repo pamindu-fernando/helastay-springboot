@@ -88,3 +88,13 @@ The application includes a `prod` profile configured for production environments
 *   `backend/src/main/resources/`: Contains the application configuration (`application.properties`) and database seed files (`data.sql`).
 *   `backend/src/main/resources/static/`: Contains the frontend UI pages and assets (HTML, CSS, JavaScript, Images).
 *   `backend/uploads/`: Directory used for storing user-uploaded media files.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=pamindu-fernando%2Fhelastay-springboot&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pamindu-fernando/helastay-springboot&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pamindu-fernando/helastay-springboot&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=pamindu-fernando/helastay-springboot&type=date&legend=bottom-right" />
+ </picture>
+</a>
